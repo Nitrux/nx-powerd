@@ -1,0 +1,83 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the nx-powerd package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: nx-powerd\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/nx-powerd/issues\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: main.cpp:183
+msgid "AC Connected"
+msgstr ""
+
+#: main.cpp:170
+msgid "AC detected: performance"
+msgstr ""
+
+#: main.cpp:199
+msgid "Battery Care"
+msgstr ""
+
+#: main.cpp:189
+msgid "Battery Charged"
+msgstr ""
+
+#: main.cpp:190
+msgid "Battery Critical"
+msgstr ""
+
+#: main.cpp:189
+msgid "Battery is at %1%."
+msgstr ""
+
+#: main.cpp:188
+msgid "Battery is at %1%. Consider stopping at ~80% for longevity."
+msgstr ""
+
+#: main.cpp:190
+msgid "Battery is at %1%. Please connect AC power."
+msgstr ""
+
+#: main.cpp:188
+msgid "Charge Complete"
+msgstr ""
+
+#: main.cpp:183
+msgid "Charging."
+msgstr ""
+
+#: main.cpp:199
+msgid ""
+"If you plan to stay on AC, consider enabling a charge limit (if supported) "
+"or unplugging occasionally to reduce long-term wear."
+msgstr ""
+
+#: main.cpp:173
+msgid "On battery (%1%): balanced"
+msgstr ""
+
+#: main.cpp:172
+msgid "On battery (%1%): performance"
+msgstr ""
+
+#: main.cpp:171
+msgid "On battery (%1%): power-saver"
+msgstr ""
+
+#: main.cpp:179
+msgid "Power Profile"
+msgstr ""
+
+#: main.cpp:163
+msgid "System Message"
+msgstr ""

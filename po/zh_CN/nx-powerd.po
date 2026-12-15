@@ -1,0 +1,149 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the nx-powerd package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: nx-powerd\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/nx-powerd/issues\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: TolkTolk\n"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["20b20e96ae070c6da7eeb30e0f07335ad44dacd86771cd7dd456a4cad431f8e8",
+# "contextual:02e464f00c8067b33606e768de18786624521d34fe335a6c4c2b5fc1045d3a18"]]
+#: main.cpp:183
+msgid "AC Connected"
+msgstr "已连接交流电'},"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["028a5e04736605ea6f8436f7abd0078941b369587713597b150eb8395276c9ec",
+# "contextual:38f78e7abb5882d035a87470abe38279734de864c06fee72842c42ad4b667ae2"]]
+#: main.cpp:170
+msgid "AC detected: performance"
+msgstr "检测到交流电：使用高性能模式"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["77c5d7254edc02fe9d28e22ebec94322d3ce7d1b596735ba285e61bd6f7ff6d2",
+# "contextual:65fcab16c62c958356567906efdac0eaaf1a050a43c31b28ba2a4b7fb362790c"]]
+#: main.cpp:199
+msgid "Battery Care"
+msgstr "电池保养"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["207352ae99999b1edb0695206468f4f79c82dc6a22ac163bda65628ab3031a40",
+# "contextual:2c05133b557dc34fdb30ff51daa512de96bc1c7b2153bb63578127a4001844a5"]]
+#: main.cpp:189
+msgid "Battery Charged"
+msgstr "电池已充满"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3b16d0641a9d2fd355a6272661fa63a6523ece0f9e553851bcb9b1742a277174",
+# "contextual:00478df91fc72530d416b46a279881f550fba0591b85ad95b469d5c338733a99"]]
+#: main.cpp:190
+msgid "Battery Critical"
+msgstr "电池电量危急"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a1e29da7970b95b527ee2e82f769803540c957234949bcfc1e3850beaecd5cd5",
+# "contextual:2c05133b557dc34fdb30ff51daa512de96bc1c7b2153bb63578127a4001844a5"]]
+#: main.cpp:189
+msgid "Battery is at %1%."
+msgstr "电池电量为 %1%。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["998ae949734474a975b7b5ab498d0fe587762c8dbee49652c0840cf08f7184e0",
+# "contextual:6d62903cd674d305db4e7dfe68102d80e60ab74599b52372e7ebcb7e1f5ca4df"]]
+#: main.cpp:188
+msgid "Battery is at %1%. Consider stopping at ~80% for longevity."
+msgstr "电池电量为 %1%。为延长电池使用寿命，建议在电量达到约 80% 时停止充电。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7a3f086adc2afa4944a1507a523bb685222fe55d924bb473b72f95bd72d34e01",
+# "contextual:00478df91fc72530d416b46a279881f550fba0591b85ad95b469d5c338733a99"]]
+#: main.cpp:190
+msgid "Battery is at %1%. Please connect AC power."
+msgstr "电池电量为 %1%。请连接交流电源。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["78f4e2d8d6e614a9cc3d98204cb0d0d34dd6ed238592b8e72b19407fdfc40521",
+# "contextual:6d62903cd674d305db4e7dfe68102d80e60ab74599b52372e7ebcb7e1f5ca4df"]]
+#: main.cpp:188
+msgid "Charge Complete"
+msgstr "充电完成"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7b126766b67a139e0677d34a0532549f239458d2115cc193ed87ca676cd99b13",
+# "contextual:02e464f00c8067b33606e768de18786624521d34fe335a6c4c2b5fc1045d3a18"]]
+#: main.cpp:183
+msgid "Charging."
+msgstr "正在充电。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["98487feb478687d55a0b4945863a29b086bd83d7cd8dfd2adb77f381f5456cce",
+# "contextual:65fcab16c62c958356567906efdac0eaaf1a050a43c31b28ba2a4b7fb362790c"]]
+#: main.cpp:199
+msgid ""
+"If you plan to stay on AC, consider enabling a charge limit (if supported) "
+"or unplugging occasionally to reduce long-term wear."
+msgstr "如果您打算一直使用交流电，建议考虑启用充电限制功能（如果系统支持的话），或者偶尔拔掉电源以减少电池的长期损耗。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ccf74f8000b4c3084f46533f00a51523cd257f3f47e1b75b25ecd165306d4f35",
+# "contextual:eccb2a18c692dc27461ee92e2340a10d5870965275c17927f61ec942ca0c158c"]]
+#: main.cpp:173
+msgid "On battery (%1%): balanced"
+msgstr "正在充电（电量百分比：%1%）：平衡模式"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["044be7627e97b628a8bb765d704b0f880673d1a9b58232a5861bb30f62548d30",
+# "contextual:c1fdf4b05cd8e26ad1e2cf621581169d9f926e714b0177cb38e43d31c3e5c4f4"]]
+#: main.cpp:172
+msgid "On battery (%1%): performance"
+msgstr "正在充电（%1%）：高性能模式"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a6a8a3acb5d398b3460ee3afee75f256f9174e634311faf59aadb4a97b129529",
+# "contextual:3fca28751c4de71c0d7f1da3617084fe9411a9fd8167120ec6542071efb0fab7"]]
+#: main.cpp:171
+msgid "On battery (%1%): power-saver"
+msgstr "正在充电（%1%）：节能模式"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1eec0d9fc162fb20a72b52c257a5548d59425e54ff6e5138acc2c51cefe272fa",
+# "contextual:2e0674853bde3c2420586f83d5d732cccbafc8e2675ddcee60578bf27732a8db"]]
+#: main.cpp:179
+msgid "Power Profile"
+msgstr "电源配置文件"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4ce218874bc990ad5fef002d15e391e1afa65f95d3fa1c342515ff8db5561a6b",
+# "contextual:a66290417eebb44076a2a9424a70c5fdb14915c9d05087a4389146565f768e9b"]]
+#: main.cpp:163
+msgid "System Message"
+msgstr "系统消息"

@@ -1,0 +1,155 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the nx-powerd package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: nx-powerd\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/nx-powerd/issues\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: TolkTolk\n"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5b7a7e1c6766a985a89396234262aa5a1b0c7b7443136a8138c8e3098599d139",
+# "contextual:62022e11dd0f466a01ea0f510a79193b45b843a1d180450277d7ab6b2e063771"]]
+#: main.cpp:183
+msgid "AC Connected"
+msgstr "Conectado a la corriente alterna'},"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4c0ffff0e6bda0914a16752fa2720d62035e5bc9890d6ecfe9a5f01656eda45a",
+# "contextual:8cea023d70bdef66bd88341ea3b4075a25eaa3fe72480857c1b57d8b9be5d4e0"]]
+#: main.cpp:170
+msgid "AC detected: performance"
+msgstr "Se ha detectado corriente alterna: modo rendimiento"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9fac23c1d8349357eed5b069f0cc04e96c370f0a1b20e18a78e0fea162ac345d",
+# "contextual:27c1dee763916609539e0eca2fc3341d5659a968be768b28b1644331b3a6ff5a"]]
+#: main.cpp:199
+msgid "Battery Care"
+msgstr "Cuidado de la batería"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["de0721eb03ffd2943c445193fc06eebe07989c7f977ce9b0d4ddd085eb592102",
+# "contextual:2b83e1434a83a24a411a2a0f02a4c4c294a06144d7e7683883c5ac92c0d9ab69"]]
+#: main.cpp:189
+msgid "Battery Charged"
+msgstr "Batería cargada"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["05195716f2fe985bed5a74f9f8a94fb117944256fe8189f13d453b03de4d6960",
+# "contextual:27bf80035c5f6fb49a7146b501f85293d787ea00ac50a9b1cd0e7f427e691192"]]
+#: main.cpp:190
+msgid "Battery Critical"
+msgstr "Batería crítica"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["49d24ec5e132328b6cff78577ca2c62fd8f242a82189f17c2bb6db00035d28f2",
+# "contextual:2b83e1434a83a24a411a2a0f02a4c4c294a06144d7e7683883c5ac92c0d9ab69"]]
+#: main.cpp:189
+msgid "Battery is at %1%."
+msgstr "La batería está al %1%."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1e7b1e29a7b70598c76d20c196ea9c071ab51d3cc5f2455a602627f5b62c2058",
+# "contextual:401189ec3f6aa46af15b37fc30e6ec3ab4da90963d0fb9a2eead5ddcdd756932"]]
+#: main.cpp:188
+msgid "Battery is at %1%. Consider stopping at ~80% for longevity."
+msgstr ""
+"La batería está al %1%. Es recomendable detener la carga cuando alcanza "
+"aproximadamente el 80% para prolongar su vida útil."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f1f63eb2de156c28d72b92c2b896f0ca8427f20aede8c803d2ae55a6f855f6c5",
+# "contextual:27bf80035c5f6fb49a7146b501f85293d787ea00ac50a9b1cd0e7f427e691192"]]
+#: main.cpp:190
+msgid "Battery is at %1%. Please connect AC power."
+msgstr ""
+"La batería está al %1%. Por favor, conecte una fuente de alimentación CA."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["010e1e4e64222143fd31b233000d4cb41ea3240219a04e610b645027d74df3dc",
+# "contextual:401189ec3f6aa46af15b37fc30e6ec3ab4da90963d0fb9a2eead5ddcdd756932"]]
+#: main.cpp:188
+msgid "Charge Complete"
+msgstr "Carga completada"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d9785ae921ff60aee9fdefb89da788560c70d7ccbb4461507e6de605572c34b3",
+# "contextual:62022e11dd0f466a01ea0f510a79193b45b843a1d180450277d7ab6b2e063771"]]
+#: main.cpp:183
+msgid "Charging."
+msgstr "Cargando."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a25a2667ea4b2ff456bd63439896153cf8e0d2c98575355ec4e402bccfe7a20f",
+# "contextual:27c1dee763916609539e0eca2fc3341d5659a968be768b28b1644331b3a6ff5a"]]
+#: main.cpp:199
+msgid ""
+"If you plan to stay on AC, consider enabling a charge limit (if supported) "
+"or unplugging occasionally to reduce long-term wear."
+msgstr ""
+"Si planea permanecer conectado a la corriente eléctrica, considere activar "
+"un límite de carga (si está disponible) o desconectarlo ocasionalmente para "
+"reducir el desgaste a largo plazo."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["52ee75c33e2c73f570ba2fcb14c40a790be9db143c4c95523b07ab5b05df3a2e",
+# "contextual:52acef17fe9371b7c934488caa362efccb6963d85d53a1f569118934ee5d3be6"]]
+#: main.cpp:173
+msgid "On battery (%1%): balanced"
+msgstr "En carga (%1%): equilibrado"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["75dcaa9e433c83611b844e06f9e28c9741b0bfaa0135126848d434469cd78fb7",
+# "contextual:c4fde76b33c1fe9ba42245520bc2cf9187bc0f68accf88815bc7370112e26cdd"]]
+#: main.cpp:172
+msgid "On battery (%1%): performance"
+msgstr "En carga (%1%): rendimiento"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["02cf684930d3920f97e0cab2628b4edf6412d2c36a883030fbc290fb81c8452f",
+# "contextual:663ba8b0f787e5d087c0b4d3c2d77cda2309169f22ce17b48e7bf468138b9d68"]]
+#: main.cpp:171
+msgid "On battery (%1%): power-saver"
+msgstr "En carga (%1%): modo ahorro de energía"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["73f1c6bec42f9feb0cfc3fedbc96ecececa3501848494e2d0ff5dfb018d5909b",
+# "contextual:391cb874aac60348fcd5fd026455204901240e66cd1c37e7c096aacde0b315c7"]]
+#: main.cpp:179
+msgid "Power Profile"
+msgstr "Perfil de Energía"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3a4a625643062b58f1c133ed36f702417b9c2394f0e4d18f24247ee39b251210",
+# "contextual:713582f6e41fc45dbbc6cc4423e74c01565b92b1ccfeee90471f5ef414f0d191"]]
+#: main.cpp:163
+msgid "System Message"
+msgstr "Mensaje del sistema"
